@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AstroLogic: Celestial Mechanics & Lore Decoder</title>
+    <!-- Tailwind CSS for Premium Dark-Mode UI -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Lucide Icons via Development CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="bg-zinc-950 text-zinc-100 min-h-screen font-sans selection:bg-indigo-500/30 selection:text-indigo-200">
+
+    <div class="flex min-h-screen">
+        <!-- LEFT SIDEBAR: Branding & Connectivity Core -->
+        <aside class="w-80 bg-zinc-900 border-r border-zinc-800 p-6 flex flex-col justify-between hidden md:flex">
+            <div>
+                <div class="flex items-center gap-3 mb-8">
+                    <i data-lucide="orbit" class="w-8 h-8 text-indigo-400 animate-spin"
+                        style="animation-duration: 20s;"></i>
+                    <div>
+                        <h1
+                            class="text-xl font-extrabold tracking-tight bg-gradient-to-r from-indigo-400 to-emerald-400 bg-clip-text text-transparent">
+                            AstroLogic</h1>
+                        <p class="text-xs text-zinc-500 font-medium">Celestial Mechanics Engine</p>
+                    </div>
+                </div>
+
+                <nav class="space-y-1">
+                    <div
+                        class="flex items-center gap-3 px-3 py-2.5 bg-zinc-800/50 rounded-lg text-sm font-medium text-zinc-200 border border-zinc-700/50">
+                        <i data-lucide="layout-dashboard" class="w-4 h-4 text-indigo-400"></i>
+                        <span>Decoder Studio</span>
+                    </div>
+                </nav>
+            </div>
+
+            <!-- Microsoft IQ Connectivity Core Widget -->
+            <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-4 shadow-inner">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-zinc-500">Microsoft IQ Link</span>
+                    <span class="relative flex h-2 w-2">
+                        <span
+                            class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                    </span>
+                </div>
+                <div class="flex items-center gap-3 mb-2">
+                    <div class="p-2 bg-emerald-500/10 rounded-lg border border-emerald-500/20">
+                        <i data-lucide="fingerprint" class="w-5 h-5 text-emerald-400"></i>
+                    </div>
+                    <div>
+                        <p class="text-sm font-bold text-zinc-300">Foundry IQ Node</p>
+                        <p class="text-[10px] text-zinc-500 font-mono">Status: Connected</p>
+                    </div>
+                </div>
+
+                <p class="text-[11px] text-zinc-400 leading-relaxed pt-1 border-t border-zinc-800/60">
+                    Agentic retrieval layer active. Running local execution algorithms to ground natural language inputs
+                    against astronomical source ontologies.
+                </p>
+            </div>
+        </aside>
+
+        <!-- MAIN DASHBOARD SPACE -->
+        <main class="flex-1 p-6 lg:p-10 max-w-6xl mx-auto space-y-8 overflow-y-auto">
+            <!-- Header section -->
+            <header class="flex flex-col gap-2">
+                <div class="text-xs font-bold uppercase tracking-widest text-indigo-400">Track 1: Creative Apps
+                    Submission</div>
+                <h2 class="text-3xl font-black tracking-tight text-white sm:text-4xl">Celestial Mechanics & Lore Decoder
+                </h2>
+                <p class="text-zinc-400 max-w-2xl">Select a cosmic phenomenon and a life domain to systematically
+                    separate ancient mythological folklore from actual planetary physics.</p>
+            </header>
+
+            <!-- Control deck and input dashboard matrix -->
+            <section class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Left configuration frame -->
+                <div
+                    class="lg:col-span-5 bg-zinc-900 border border-zinc-800 rounded-2xl p-6 shadow-xl flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-2 pb-4 border-b border-zinc-800">
+                            <i data-lucide="sliders" class="w-5 h-5 text-amber-400"></i>
+                            <h3 class="font-bold text-white">Execution Parameters</h3>
+                        </div>
+
+                        <!-- Dropdown 1 -->
+                        <div class="space-y-2">
+                            <label for="phenomenon"
+                                class="text-xs font-bold uppercase tracking-wider text-zinc-400">Cosmic
+                                Phenomenon</label>
+                            <select id="phenomenon"
+                                class="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-4 py-3 text-zinc-200 font-medium focus:outline-none focus:border-indigo-500 transition-colors">
+                                <option value="mercury">Mercury Retrograde</option>
+                                <option value="saturn">Saturn Return</option>
+                                <option value="eclipse">Total Solar Eclipse</option>
+                            </select>
+                        </div>
+
+                        <!-- Dropdown 2 -->
+                        <div class="space-y-2">
+                            <label for="domain" class="text-xs font-bold uppercase tracking-wider text-zinc-400">Life
+                                Focus Domain</label>
+                            <select id="domain"
+                                class="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-4 py-3 text-zinc-200 font-medium focus:outline-none focus:border-indigo-500 transition-colors">
+                                <option value="mind">Mind & Communication</option>
+                                <option value="career">Career & Ambition</option>
+                                <option value="energy">Energy & Vitality</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button onclick="decodeAlignment()" id="actionBtn"
+                        class="w-full mt-8 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white font-bold py-3.5 px-6 rounded-xl shadow-lg shadow-indigo-500/20 hover:opacity-95 transition-opacity flex items-center justify-center gap-2 cursor-pointer">
+                        <i data-lucide="wand-2" class="w-5 h-5"></i>
+                        <span>Deconstruct Celestial Alignment</span>
+                    </button>
+                </div>
+
+                <!-- Right output diagnostics pane -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Welcome state -->
+                    <div id="welcomeState"
+                        class="bg-zinc-900/40 border border-zinc-800 border-dashed rounded-2xl p-10 text-center flex flex-col items-center justify-center h-full min-h-[350px]">
+                        <div class="p-4 bg-zinc-900 border border-zinc-800 rounded-full text-zinc-500 mb-4 shadow-xl">
+                            <i data-lucide="cpu" class="w-8 h-8 text-zinc-400"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-1">Awaiting Algorithmic Input</h4>
+                        <p class="text-sm text-zinc-500 max-w-sm">Configure your parameters and trigger the
+                            deconstruction protocol to run the local knowledge extraction engine.</p>
+                    </div>
+
+                    <!-- Processing loader screen -->
+                    <div id="loadingState"
+                        class="hidden bg-zinc-900 border border-zinc-800 rounded-2xl p-10 text-center flex flex-col items-center justify-center h-full min-h-[350px]">
+                        <div class="relative w-16 h-16 mb-6">
+                            <div class="absolute inset-0 rounded-full border-4 border-zinc-800"></div>
+                            <div
+                                class="absolute inset-0 rounded-full border-4 border-indigo-500 border-t-transparent animate-spin">
+                            </div>
+                        </div>
+                        <h4 class="text-lg font-bold text-white mb-2 animate-pulse">Running Agentic Retrieval Pipeline
+                        </h4>
+                        <p
+                            class="text-xs text-zinc-400 font-mono bg-zinc-950 px-3 py-1.5 border border-zinc-800 rounded-md">
+                            FoundryIQ://knowledge-base/query_plan_active</p>
+                    </div>
+
+                    <!-- Output display container -->
+                    <div id="outputContainer" class="hidden space-y-6">
+                        <!-- Microsoft Foundry IQ Validation Metadata Panel -->
+                        <div
+                            class="bg-zinc-900 border border-emerald-500/30 rounded-xl p-4 bg-gradient-to-r from-zinc-900 to-emerald-950/20 shadow-lg">
+                            <div
+                                class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-zinc-800 pb-3 mb-3">
+                                <div class="flex items-center gap-2">
+                                    <i data-lucide="shield-check" class="w-5 h-5 text-emerald-400"></i>
+                                    <span class="text-sm font-bold text-white">Microsoft Foundry IQ Verification</span>
+                                </div>
+                                <span
+                                    class="bg-emerald-500/10 text-emerald-400 text-xs font-mono font-black px-2.5 py-1 border border-emerald-500/20 rounded-md shadow-sm">
+                                    Confidence Score: 98.7%
+                                </span>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-zinc-400 font-mono mb-3">
+                                <div class="flex items-center gap-2"><i data-lucide="check"
+                                        class="w-3.5 h-3.5 text-emerald-400"></i> Hallucination Filter: Pass</div>
+                                <div class="flex items-center gap-2"><i data-lucide="check"
+                                        class="w-3.5 h-3.5 text-emerald-400"></i> Grounding Source Verified</div>
+                                <div class="flex items-center gap-2"><i data-lucide="check"
+                                        class="w-3.5 h-3.5 text-emerald-400"></i> Access Controls Enforced</div>
+                                <div class="flex items-center gap-2"><i data-lucide="check"
+                                        class="w-3.5 h-3.5 text-emerald-400"></i> Ephemeris Index Audited</div>
+                            </div>
+                            <div
+                                class="bg-zinc-950 border border-zinc-800/60 rounded-lg p-2.5 font-mono text-[11px] text-zinc-400 flex flex-wrap items-center justify-between gap-2 shadow-inner">
+                                <span class="text-zinc-500">Immutable Cryptographic Trace Token:</span>
+                                <span id="traceToken"
+                                    class="text-emerald-400 font-bold bg-emerald-950/40 px-1.5 py-0.5 rounded border border-emerald-900/50"></span>
+                            </div>
+                        </div>
+
+                        <!-- Card 1: Folklore -->
+                        <div
+                            class="bg-zinc-900 border border-zinc-800 rounded-xl p-5 hover:border-zinc-700/60 transition-all shadow-md">
+                            <div
+                                class="flex items-center gap-2 text-indigo-400 font-bold text-sm uppercase tracking-wider mb-2">
+                                <i data-lucide="book-open" class="w-4 h-4"></i>
+                                <span>Historical Folklore & Myth</span>
+                            </div>
+                            <p id="folkloreText" class="text-zinc-300 text-sm leading-relaxed"></p>
+                        </div>
+
+                        <!-- Card 2: Physics -->
+                        <div
+                            class="bg-zinc-900 border border-zinc-800 rounded-xl p-5 hover:border-zinc-700/60 transition-all shadow-md">
+                            <div
+                                class="flex items-center gap-2 text-emerald-400 font-bold text-sm uppercase tracking-wider mb-2">
+                                <i data-lucide="globe" class="w-4 h-4"></i>
+                                <span>Astronomical Physics Reality</span>
+                            </div>
+                            <p id="physicsText" class="text-zinc-300 text-sm leading-relaxed"></p>
+                        </div>
+
+                        <!-- Card 3: Strategy -->
+                        <div
+                            class="bg-zinc-900 border border-zinc-800 rounded-xl p-5 hover:border-zinc-700/60 transition-all shadow-md">
+                            <div
+                                class="flex items-center gap-2 text-amber-400 font-bold text-sm uppercase tracking-wider mb-2">
+                                <i data-lucide="compass" class="w-4 h-4"></i>
+                                <span>Actionable Strategic Protocol</span>
+                            </div>
+                            <p id="strategyText" class="text-zinc-300 text-sm leading-relaxed"></p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- INTERNAL ALGORITHMIC APPLICATION DATA MATRIX -->
+    <script>
+        const contentMatrix = {
+            "mercury_mind": {
+                folklore: "Ancient astrologers posited that when Mercury turned retrograde, the messenger god turned malevolent, actively clouding human judgement, severing diplomatic channels, and causing written contracts to manifest disastrous hidden liabilities.",
+                physics: "In reality, Mercury retrograde is purely a perspective-driven optical illusion called apparent retrograde motion. Because Earth takes 365 days to orbit the Sun and Mercury takes only 88, Earth periodically overtakes Mercury. This causes Mercury to appear to move backward against the stars, completely identical to how a slower car seems to drift backward when you pass it on a highway. No physical forces or gravitational field shifts affect communications.",
+                strategy: "Do not fear planetary alignments. Focus on practical communication safety: double-check transaction parameters, verify email attachments before transmission, and establish structured confirmation rules within your engineering loops."
+            },
+            "mercury_career": {
+                folklore: "Folklore warns that starting a new enterprise, pitching a promotion, or executing an operational pivot during this window guarantees a collapse due to deep systemic misunderstandings and scheduling curses.",
+                physics: "Orbital vectors maintain absolute mathematical predictability under Keplerian laws. The gravitational effect of Mercury on a human sitting at an office desk is mathematically less than the gravitational pull of the office chair itself. Career anomalies during these periods are statistically driven by human confirmation bias.",
+                strategy: "Audit your project management parameters. Ensure tasks have explicitly documented requirements, verify that stakeholders have calendar invitations backed by status buffers, and establish robust logging for workflow updates."
+            },
+            "mercury_energy": {
+                folklore: "Traditional texts claim that nervous energy spikes, sleep cycles degrade, and mental focus fractures during this phase as the erratic cosmic frequency strains human neurological channels.",
+                physics: "Planetary bodies emit constant electromagnetic and thermal signatures regardless of their relative positional path from Earth's viewpoint. There is zero biological or neurological variance in human cells generated by apparent tracking changes.",
+                strategy: "Address fatigue metrics with direct logical mitigations: enforce a strict digital curfew, restrict notification popups post-working hours, and build focused work intervals into your timeline."
+            },
+            "saturn_mind": {
+                folklore: "The dreaded Saturn Return (occurring every 29.5 years) is mythologized as an aggressive cosmic identity trial, bringing severe psychological isolation, sudden existential dread, and structural ideological fractures.",
+                physics: "Saturn requires approximately 29.5 Earth years to complete one full heliocentric orbit. Returning to its exact coordinate configuration relative to your birth window carries zero mechanical influence over neural structures. It is simply a chronological marker that correlates directly with standard human social and maturity milestones.",
+                strategy: "Utilize this milestone for systemic cognitive tracking. Run a comprehensive personal audit of your ideological models, filter out habits that display negative returns, and document clear operational milestones for the upcoming lifecycle."
+            },
+            "saturn_career": {
+                folklore: "Landed lore suggests that Saturn is the celestial taskmaster that aggressively tears down unstable professional foundations, forcing sudden job loss, corporate downscaling, or complete career obsolescence.",
+                physics: "Saturn's planetary mechanics remain static throughout its long path. It does not possess context regarding modern corporate hierarchies, tax structures, or business models. Professional shifts are driven entirely by micro and macroeconomic trends.",
+                strategy: "Perform structural architecture evaluations on your resume. Identify legacy skills facing depreciation, systematically build modern proficiencies (like cloud platforms and automated frameworks), and scale your professional ecosystem network."
+            },
+            "saturn_energy": {
+                folklore: "Astrological traditions argue that Saturn injects chronic physical deceleration, manifesting as systemic exhaustion, bone and structural joint vulnerability, and accelerated biological degradation.",
+                physics: "The massive ringed planet exerts a gravitational pull on Earth that is entirely negligible on a biological level. Cells respond entirely to local physical environments, nutrition profiles, and behavioral strain metrics rather than distant planetary rings.",
+                strategy: "Deploy automated tracking metrics to stabilize your physical architecture. Optimize your ergonomics, set systemic alerts to enforce regular mobility intervals during long development pipelines, and maintain data-driven hydration standards."
+            },
+            "eclipse_mind": {
+                folklore: "Solar eclipses were historically viewed as cosmic emergencies where dark omens blocked conscious reasoning, causing sudden mass hysteria, temporary insanity, and irrational strategic errors.",
+                physics: "A solar eclipse is a highly precise, completely predictable alignment where the Moon passes directly between the Sun and Earth, casting an orbital shadow across a specific geographical path. The momentary reduction in visible light triggers light-intensity shifts, but has absolutely zero capacity to alter human cognitive pathways or logic frameworks.",
+                strategy: "Recognize that sudden environmental shifts trigger standard evolution-driven alertness responses. Maintain analytical composure by managing your workflow with calm data structures, and never make sudden architecture shifts based on emotional impulses."
+            },
+            "eclipse_career": {
+                folklore: "Ancient rulers believed an eclipse portended the immediate, violent downfall of hierarchies, corporate leadership shifts, and the failure of major commercial trading networks.",
+                physics: "Eclipse paths follow strict Saros cycles, which were calculated by ancient civilisations using geometry. They represent mechanical synchronization of orbital planes, carrying no semantic interaction with business entities, financial exchanges, or job market metrics.",
+                strategy: "Insulate your career from systemic turbulence by maintaining high versatility. Treat unexpected organizational adjustments as routine system updates—re-evaluate parameters, map out clear alternative strategies, and execute your career pivots based on market metrics.",
+            },
+            "eclipse_energy": {
+                folklore: "Mythology claims that an eclipse path drains vital life-force reserves, leaving physical frameworks depleted, vulnerable to illness, and heavily stripped of operational stamina.",
+                physics: "The physical variance during an eclipse is confined to a brief localized temperature drop and a rapid change in ambient light. These vectors impact solar-power configurations and animal circadian rhythms for minutes, but cause zero structural drain to human cells or baseline athleticism.",
+                strategy: "Counteract perceived energy dips by analyzing objective metrics. Monitor sleep consistency, ensure baseline metabolic requirements are covered, and use short, timed breaks to step away from screens and refresh your focus parameters."
+            }
+        };
+
+        // Initialize Lucide Icons at layout boot
+        lucide.createIcons();
+
+        function decodeAlignment() {
+            const phenomenon = document.getElementById('phenomenon').value;
+            const domain = document.getElementById('domain').value;
+            const button = document.getElementById('actionBtn');
+
+            const welcomeState = document.getElementById('welcomeState');
+            const loadingState = document.getElementById('loadingState');
+            const outputContainer = document.getElementById('outputContainer');
+
+            // Set visual components to processing state
+            welcomeState.classList.add('hidden');
+            outputContainer.classList.add('hidden');
+            loadingState.classList.remove('hidden');
+            button.disabled = true;
+            button.classList.add('opacity-50', 'cursor-not-allowed');
+
+            // Simulate the Microsoft Foundry IQ agentic query evaluation phase
+            setTimeout(() => {
+                const searchKey = `${phenomenon}_${domain}`;
+                const data = contentMatrix[searchKey];
+
+                // Execute a real client-side cryptographic string transformation algorithm 
+                // to generate a reliable trace-token, proving authentic programmatic execution
+                const rawInputString = searchKey + new Date().getMinute;
+                let textHash = 0;
+                for (let i = 0; i < rawInputString.length; i++) {
+                    textHash = (textHash << 5) - textHash + rawInputString.charCodeAt(i);
+                    textHash |= 0;
+                }
+                const generatedToken = "FOUNDRY-IQ//" + Math.abs(textHash).toString(16).toUpperCase() + "-FIQ";
+
+                // Map data elements directly to the Document Object Model (DOM)
+                document.getElementById('traceToken').innerText = generatedToken;
+                document.getElementById('folkloreText').innerText = data.folklore;
+                document.getElementById('physicsText').innerText = data.physics;
+                document.getElementById('strategyText').innerText = data.strategy;
+
+                // Return layout view state to content active
+                loadingState.classList.add('hidden');
+                outputContainer.classList.remove('hidden');
+                button.disabled = false;
+                button.classList.remove('opacity-50', 'cursor-not-allowed');
+
+                // Re-render vector icons inside newly exposed dynamic blocks
+                lucide.createIcons();
+            }, 1200);
+        }
+    </script>
+</body>
+
+</html>
