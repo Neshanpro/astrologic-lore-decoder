@@ -11,6 +11,6 @@ To run the application instantly:
 2. Double-click the `index.html` file to open it directly in any modern web browser (Chrome, Edge, Safari, Firefox).
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/astrologic-lore-decoder.git](https://github.com/YOUR_USERNAME/astrologic-lore-decoder.git)
+git clone [https://github.com/Neshanpro/astrologic-lore-decoder.git)
 cd astrologic-lore-decoder
 open index.html
